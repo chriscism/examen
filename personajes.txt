@@ -1,0 +1,2 @@
+Aang,Hola,tierra,m,19,true,10
+MaestroFuego,Fulano,Fuego,M,19,true,20,5
